@@ -1,0 +1,48 @@
+---
+title: "Research"
+---
+
+## Population genomics and RAD-seq
+
+::: {.photo .banner file="images/research-popgen.jpg" alt="Pond and wetland in Nepal"}
+:::
+
+How genetic diversity is distributed within and among natural populations, and what that says about their history. This includes the 2008 paper that introduced sequenced RAD markers.
+
+::: {.publist topic="popgen"}
+:::
+
+## Evolution of form in stickleback
+
+::: {.photo .banner file="images/research-stickleback.jpg" alt="Lake in Alaska"}
+:::
+
+How armor, body shape and facial bones evolve when oceanic stickleback move into fresh water, and the genetics and development behind those changes.
+
+::: {.publist topic="morphology"}
+:::
+
+## Host genetics, the gut microbiome and disease
+
+::: {.photo .banner file="images/research-microbiome.jpg" alt="Sampling fish for microbiome work"}
+:::
+
+How a fish's genes shape its gut microbes and immune responses, and how fish can serve as models for human disease.
+
+::: {.publist topic="microbiome"}
+:::
+
+## Pipefishes, seahorses and seadragons
+
+::: {.photo .banner file="images/research-pipefish.jpg" alt="Pipefish or pipefish habitat"}
+:::
+
+Genomes and biology of the syngnathid fishes, a family known for male pregnancy.
+
+::: {.publist topic="syngnathid"}
+:::
+
+<!-- Data and code: add a section here when your repos are public, for example
+## Data and code
+- [Bay pipefish population genomics](https://github.com/...): analysis for the Ichthyology & Herpetology paper
+-->

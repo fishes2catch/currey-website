@@ -1,0 +1,10 @@
+/*-- scss:defaults --*/
+$body-bg: #0f1e21 !default;
+$body-color: #dbe6e4 !default;
+$link-color: #7cc7cb !default;
+$navbar-bg: #0a1618 !default;
+$footer-bg: $body-bg !default;
+$footer-fg: #9bb0af !default;
+
+/*-- scss:rules --*/
+:root { --lead: #f29a84; --rule: #2b4246; --quiet: #9bb0af; }

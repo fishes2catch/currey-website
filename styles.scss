@@ -1,0 +1,42 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@500;600&display=swap');
+$font-family-sans-serif: "Source Sans 3", "Helvetica Neue", Arial, sans-serif !default;
+$headings-font-family: "Source Serif 4", Georgia, serif !default;
+$headings-font-weight: 600 !default;
+$body-bg: #f8faf9 !default;
+$body-color: #1c2b2d !default;
+$link-color: #14626b !default;
+$navbar-bg: #123c43 !default;
+$navbar-fg: #eaf3f2 !default;
+$navbar-hl: #ffffff !default;
+$footer-bg: $body-bg !default;
+$footer-fg: #55696b !default;
+
+/*-- scss:rules --*/
+:root { --lead: #ab2f1f; --rule: #cfdbd9; --quiet: #55696b; }
+main.content { max-width: 46rem; font-size: 1.08rem; line-height: 1.6; }
+h1.title { font-size: 2.4rem; }
+.subtitle { color: var(--quiet); }
+h2 { margin-top: 2.5rem; border-bottom: 0; }
+.pubsummary p { font-family: "Source Serif 4", Georgia, serif; font-size: 1.25rem; line-height: 1.45; }
+.pub p { margin: 0 0 1.1rem; }
+.pub-title { font-weight: 400; }
+.pub-doi { overflow-wrap: anywhere; }
+.pub-tag { color: var(--lead); font-weight: 600; white-space: nowrap; }
+.pub-note { color: var(--quiet); }
+.by-section h3, h3.pub-year { font-size: 1.15rem; margin: 1.8rem 0 .7rem; padding-top: .7rem; border-top: 1px solid var(--rule); }
+[hidden] { display: none !important; }
+.pubfilter { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.5rem 0; }
+.pubfilter button { font: inherit; padding: .35rem .9rem; border: 1px solid currentColor; border-radius: 4px; background: transparent; color: $link-color; }
+.pubfilter button[aria-pressed="true"] { background: $link-color; color: $body-bg; border-color: $link-color; }
+.photo { margin: 0 0 2.2rem; }
+.photo img { width: 100%; height: auto; margin-bottom: .6rem; }
+.photo.banner { margin: 0 0 1.8rem; }
+.photo.banner img { aspect-ratio: 3 / 1; object-fit: cover; border-radius: 6px; margin: 0; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1.4rem; }
+.gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; }
+.gallery p { margin: .4rem 0 0; color: var(--quiet); }
+.gallery-item:only-child { grid-column: 1 / -1; }
+.photo.portrait { float: right; width: 15rem; margin: .4rem 0 1rem 1.8rem; }
+.photo.portrait img { border-radius: 6px; margin: 0; }
+@media (max-width: 600px) { .photo.portrait { float: none; width: 12rem; margin: 0 0 1.4rem; } }

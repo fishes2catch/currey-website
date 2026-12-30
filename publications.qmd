@@ -1,0 +1,12 @@
+---
+title: "Publications"
+---
+
+::: {.pubsummary}
+:::
+
+::: {.pubfilter}
+:::
+
+::: {.publist .by-section}
+:::

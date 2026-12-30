@@ -1,0 +1,43 @@
+---
+title: "Images"
+---
+
+## Published photographs
+
+::: {.photo file="images/stickleback-juvenile-head.jpg" alt="Head of a juvenile stickleback with developing bone stained red and cartilage stained blue"}
+**Juvenile stickleback head.** Developing bone is stained red and forming cartilage blue. Image: Mark Currey. Issue image for [*PLoS Genetics* 6(2), February 2010](https://journals.plos.org/plosgenetics/article?id=10.1371/image.pgen.v06.i02), and later an [Image of the Day in *The Scientist*](https://www.the-scientist.com/image-of-the-day-technicolor-stickleback-39478).
+:::
+
+::: {.photo file="images/stickleback-plate-development.jpg" alt="Threespine stickleback photographed for a figure on lateral plate development"}
+**Lateral plate development in threespine stickleback.** Photos: Mark Currey. Published in the figure for Cresko (2008), "Armor development and fitness," [*Science* 322, 204–206](https://doi.org/10.1126/science.1165663).
+:::
+
+::: {.photo file="images/stickleback-head-alizarin.jpg" alt="Head of a marine threespine stickleback with its bones stained red"}
+**Marine threespine stickleback, Alaska.** Fluorescence microscope image of the head, with bone stained in Alizarin red. Image: Mark Currey. Published in [PNAS, *In This Issue*, December 29, 2015](https://www.pnas.org/doi/full/10.1073/iti5215112).
+:::
+
+::: {.photo file="images/gulf-pipefish-juvenile.jpg" alt="Juvenile Gulf pipefish with bones stained red and cartilage stained blue"}
+**Juvenile Gulf pipefish.** Bone is stained red and cartilage blue. The bony armor is still mostly transparent because it has not fully ossified. Photo: Mark Currey. Released with the [Gulf pipefish genome paper](https://www.eurekalert.org/multimedia/915115), 2016.
+:::
+
+::: {.photo file="images/stickleback-breeding-male.jpg" alt="Breeding male threespine stickleback from seawater"}
+**Breeding male threespine stickleback from seawater.** Photo: Mark Currey. Published in [University of Oregon news](https://news.uoregon.edu/content/uo-led-study-shows-fish-evolved-rapidly-after-1964-alaska-quake) and [Futurity](https://www.futurity.org/threespine-stickleback-fish-evolution-1070162-2/), 2015.
+:::
+
+<!-- Figures from open-access papers. These papers are CC BY 4.0, so their figures can be reused with credit.
+Save the figure to the file name shown, then move the block below this comment.
+
+## Figures from papers
+
+::: {.photo file="images/seadragon-anatomy.jpg" alt="Anatomy of the weedy seadragon"}
+**Weedy seadragon anatomy.** Figure 1 from Small et al. (2022), [PNAS 119(26), e2119602119](https://doi.org/10.1073/pnas.2119602119), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+:::
+
+::: {.photo file="images/rad-mapping.jpg" alt="Mapping stickleback lateral plate armor with RAD markers"}
+**Mapping lateral plate armor with sequenced RAD markers.** Figure 2 from Baird et al. (2008), [PLoS ONE 3(10), e3376](https://doi.org/10.1371/journal.pone.0003376), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+:::
+
+::: {.photo file="images/bay-pipefish-body-sites.jpg" alt="Pregnant bay pipefish with sampled body sites labeled"}
+**Body sites sampled on a pregnant bay pipefish.** From Figure 1 of Barker et al. (2025), [Animal Microbiome 7, 112](https://doi.org/10.1186/s42523-025-00476-y), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+:::
+-->

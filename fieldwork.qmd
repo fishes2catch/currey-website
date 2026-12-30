@@ -1,0 +1,26 @@
+---
+title: "Fieldwork"
+---
+
+My research starts with wild fish. These are some of the places I have collected them.
+
+## Oregon
+
+I collect threespine stickleback in Oregon to study how populations differ from one another.
+
+::: {.gallery folder="images/field/oregon"}
+:::
+
+## Alaska
+
+Oceanic stickleback have moved into fresh water many times in Alaska, which makes it one of the best places to study how they adapt.
+
+::: {.gallery folder="images/field/alaska"}
+:::
+
+## Nepal
+
+I am leading a study of the population genetics of free-living zebrafish in Nepal.
+
+::: {.gallery folder="images/field/nepal"}
+:::

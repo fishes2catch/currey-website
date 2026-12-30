@@ -1,0 +1,53 @@
+---
+title: "Mark C. Currey"
+subtitle: "Senior Research Scientist, Cresko Lab, University of Oregon"
+pagetitle: "Mark C. Currey"
+---
+
+::: {.photo .banner file="images/field-banner.jpg" alt="Snow-covered mountains above green forest in Alaska"}
+:::
+
+::: {.photo .portrait file="images/mark-currey.jpg" alt="Mark Currey in waders at a fish facility in Nepal"}
+:::
+
+I am an evolutionary biologist and population geneticist in the [Cresko Lab](https://wcresko.github.io/lab_website/) at the University of Oregon, where I began as a research technician in 2004 after completing my biology degree. I am now a Senior Research Scientist in the lab and Research Coordinator for the Institute of Ecology and Evolution. My research focuses on how populations become genetically different from one another, and what patterns of genetic variation can tell us about their evolutionary history and adaptation to different environments.
+
+Much of my research has focused on threespine stickleback, a small fish that has repeatedly moved from marine environments into freshwater habitats and evolved in remarkably similar ways. This makes stickleback an excellent system for studying the processes of evolution. I was part of the research group that developed RAD sequencing in 2008, and I have since used this approach to investigate genetic variation among stickleback populations across Oregon and Alaska. More recently, I have applied population genomic approaches to bay pipefish from Coos Bay, Oregon, and am leading a study of free-living zebrafish populations in Nepal.
+
+I am also interested in the relationships between animals and the microbial communities associated with them. In stickleback, I have worked with colleagues to investigate how host genetics and environmental conditions shape gut microbial communities, as well as how the fish's immune system responds to those microbes. In bay pipefish, we have studied the microbial communities in the male brood pouch, where developing young are carried, to better understand where those microbes originate and how they differ from microbial communities elsewhere in the body.
+
+I enjoy being involved in research from beginning to end, from collecting fish in the field to preparing sequencing libraries and analyzing genomic data. As sequencing technologies have advanced and datasets have grown, more of my work has shifted toward bioinformatics and computational analysis. I have pursued additional training in these areas to keep pace with new methods and to help develop those skills within the lab.
+
+In addition to my research, I built and have managed the lab's fish facility since the lab opened. The facility houses the threespine stickleback and Gulf pipefish that support much of our research. Maintaining healthy animals and reliable experimental systems is an essential part of making that research possible.
+
+Mentoring students is another part of my work that I particularly enjoy. I help graduate students and postdoctoral researchers plan experiments, work through sequencing data, and develop their research skills. I also mentor undergraduates through the Summer Program for Undergraduate Research and the Clark Honors College, as well as high school students getting their first experience with scientific research.
+
+[Google Scholar](https://scholar.google.com/citations?user=SDhEBPMAAAAJ) · [ORCID](https://orcid.org/0000-0003-3688-7208) · [Lab profile](https://wcresko.github.io/lab_website/people/currey.html)
+
+::: {.pubsummary}
+:::
+
+[See all publications](publications.qmd)
+
+## First and co-first author papers
+
+::: {.publist role="first"}
+:::
+
+## University roles and service
+
+- Research Coordinator, Institute of Ecology and Evolution, including the Shared Molecular Laboratory
+- COVID-19 testing laboratory, University of Oregon, 2021 through campus reopening: collected samples and managed them through the testing pipeline
+- Co-developed university policies for the care of aquatic animals in research
+
+## Education
+
+- M.S., Population Genetics, University of Oregon, 2014
+- B.S., Biology, University of Oregon, 2004
+- A.A., General Studies, Chemeketa Community College, 1994
+
+## Contact
+
+[mcurrey@uoregon.edu](mailto:mcurrey@uoregon.edu)\
+324 Pacific Hall, Institute of Ecology and Evolution\
+University of Oregon, Eugene, Oregon

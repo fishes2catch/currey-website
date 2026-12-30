@@ -1,0 +1,42 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+  resources:
+    - images
+
+website:
+  title: "Mark C. Currey"
+  # Uncomment and set after you know the address:
+  # site-url: https://fishes2catch.github.io/currey-website/
+  search: false
+  navbar:
+    left:
+      - text: About
+        href: index.qmd
+      - text: Research
+        href: research.qmd
+      - text: Fieldwork
+        href: fieldwork.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Images
+        href: images.qmd
+  page-footer:
+    left: "Mark C. Currey, University of Oregon"
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+      dark: [cosmo, styles.scss, styles-dark.scss]
+    toc: false
+    lang: en
+
+# Builds every publication list from publications.bib
+filters:
+  - _filters/publist.lua
+
+pub-bib: publications.bib
+pub-author: Currey
